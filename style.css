@@ -1,0 +1,140 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  min-height: 100vh;
+  overflow-x: hidden;
+  color: white;
+  background: #0f172a;
+  background: linear-gradient(135deg, #0f172a, #1e293b, #0ea5e9);
+  background-size: 300% 300%;
+  animation: bgMove 10s infinite alternate;
+}
+
+@keyframes bgMove {
+  0% { background-position: left; }
+  100% { background-position: right; }
+}
+
+
+.blob {
+  position: absolute;
+  width: 250px;
+  height: 250px;
+  filter: blur(50px);
+  opacity: 0.6;
+  z-index: 0;
+}
+
+.blob1 {
+  background: #38bdf8;
+  top: 10%;
+  left: 10%;
+}
+
+.blob2 {
+  background: #a855f7;
+  bottom: 10%;
+  right: 10%;
+}
+
+
+.nav {
+  display: flex;
+  justify-content: flex-end;
+  padding: 15px 25px;
+  background: #1f273b;
+}
+
+#themeBtn {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+
+.container {
+  padding: 30px;
+  position: relative;
+  z-index: 2;
+  max-width: 1200px; 
+  margin: 0 auto;
+}
+
+
+.glass {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px); 
+  border: 1px solid rgba(255, 255, 255, 0.2); 
+  border-radius: 20px;
+  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr; 
+  gap: 20px;
+}
+
+
+.hero {
+  text-align: center;
+  margin-bottom: 20px;
+  padding: 50px;
+}
+
+
+.card {
+  padding: 25px;
+}
+
+
+.card:hover {
+  border-color: #38bdf8; 
+  box-shadow: 0 10px 25px rgba(56, 189, 248, 0.2);
+}
+
+.glass:hover {
+  transform: translateY(-8px);
+}
+
+.cta {
+  margin-top: 15px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 10px;
+  background: #38bdf8;
+  color: black;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.cta:hover {
+  opacity: 0.9;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  margin-top: 30px;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+
+@media (min-width: 768px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr); 
+  }
+
+  
+  .hero {
+    grid-column: span 2; 
+  }
+}
